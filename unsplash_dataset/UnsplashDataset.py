@@ -12,7 +12,7 @@ from tqdm import tqdm
 TSV_FILE = Path("unsplash_dataset/photos.tsv000")
 OUTPUT_DIR = Path("dataset")
 
-MAX_IMAGES = 1000
+MAX_IMAGES = 5000
 MIN_WIDTH = 1000
 MIN_HEIGHT = 700
 
